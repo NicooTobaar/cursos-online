@@ -1,0 +1,48 @@
+.estado {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-sm);
+  padding: var(--space-xl) var(--space-lg);
+  text-align: center;
+  color: var(--color-ink-soft);
+}
+
+.estado__icono {
+  font-size: 2rem;
+  opacity: 0.6;
+}
+
+.estado__titulo {
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  color: var(--color-ink);
+}
+
+.estado__texto {
+  font-size: 0.95rem;
+  max-width: 32ch;
+}
+
+.alerta {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-sm);
+  padding: var(--space-sm) var(--space-md);
+  border-radius: var(--radius-sm);
+  font-size: 0.9rem;
+  margin-bottom: var(--space-md);
+}
+
+.alerta--error {
+  background: #FBEAE8;
+  color: var(--color-danger);
+  border: 1px solid #F0C5C0;
+}
+
+.alerta--exito {
+  background: #E7F3ED;
+  color: var(--color-success);
+  border: 1px solid #BFE2D1;
+}

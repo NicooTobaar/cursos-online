@@ -1,0 +1,92 @@
+.cursos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: var(--space-md);
+}
+
+.tarjeta-curso {
+  background: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: var(--space-md);
+  box-shadow: var(--shadow-soft);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.tarjeta-curso__titulo {
+  font-size: 1.15rem;
+}
+
+.tarjeta-curso__instructor {
+  font-size: 0.85rem;
+  color: var(--color-accent);
+  font-weight: 600;
+}
+
+.tarjeta-curso__descripcion {
+  font-size: 0.9rem;
+  color: var(--color-ink-soft);
+  flex: 1;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.tarjeta-curso__meta {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.82rem;
+  color: var(--color-ink-soft);
+  border-top: 1px dashed var(--color-border);
+  padding-top: var(--space-sm);
+}
+
+.tarjeta-curso__precio {
+  font-weight: 700;
+  color: var(--color-ink);
+}
+
+.tarjeta-curso__acciones {
+  display: flex;
+  gap: var(--space-sm);
+  margin-top: var(--space-xs);
+  flex-wrap: wrap;
+}
+
+.boton--sm {
+  padding: 0.45rem 0.8rem;
+  font-size: 0.82rem;
+  width: auto;
+}
+
+.boton--secundario {
+  background: var(--color-paper-alt);
+  color: var(--color-ink);
+}
+
+.boton--secundario:hover {
+  background: var(--color-border);
+}
+
+.boton--peligro {
+  background: transparent;
+  color: var(--color-danger);
+  border: 1px solid #F0C5C0;
+}
+
+.boton--peligro:hover {
+  background: #FBEAE8;
+}
+
+.boton--bloque {
+  width: 100%;
+}
+
+.toolbar-pagina {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: var(--space-md);
+}

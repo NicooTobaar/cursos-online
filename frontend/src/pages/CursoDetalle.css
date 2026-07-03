@@ -1,0 +1,69 @@
+.curso-detalle__cabecera {
+  background: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: var(--space-lg);
+  margin-bottom: var(--space-lg);
+  box-shadow: var(--shadow-soft);
+}
+
+.curso-detalle__instructor {
+  color: var(--color-accent);
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.curso-detalle__descripcion {
+  margin-top: var(--space-sm);
+  color: var(--color-ink-soft);
+}
+
+.curso-detalle__meta {
+  margin-top: var(--space-md);
+  display: flex;
+  gap: var(--space-lg);
+  font-size: 0.85rem;
+  color: var(--color-ink-soft);
+}
+
+.modulos-lista {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.modulo-item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  background: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  padding: var(--space-sm) var(--space-md);
+}
+
+.modulo-item__numero {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.1rem;
+  color: var(--color-accent);
+  min-width: 2.2rem;
+}
+
+.modulo-item__info {
+  flex: 1;
+}
+
+.modulo-item__titulo {
+  font-weight: 600;
+}
+
+.modulo-item__video {
+  font-size: 0.8rem;
+  color: var(--color-ink-soft);
+}
+
+.modulo-item__acciones {
+  display: flex;
+  gap: var(--space-xs);
+}

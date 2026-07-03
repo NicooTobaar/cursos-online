@@ -1,0 +1,35 @@
+.progreso-trazo {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.progreso-trazo__svg {
+  flex-shrink: 0;
+}
+
+.progreso-trazo__fondo {
+  fill: none;
+  stroke: var(--color-border);
+  stroke-width: 6;
+  stroke-linecap: round;
+}
+
+.progreso-trazo__valor {
+  fill: none;
+  stroke: var(--color-accent);
+  stroke-width: 6;
+  stroke-linecap: round;
+  transition: stroke-dashoffset 0.6s ease;
+}
+
+.progreso-trazo__valor--completo {
+  stroke: var(--color-success);
+}
+
+.progreso-trazo__texto {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--color-ink-soft);
+  white-space: nowrap;
+}

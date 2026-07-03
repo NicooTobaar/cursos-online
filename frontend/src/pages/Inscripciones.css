@@ -1,0 +1,68 @@
+.inscripciones-lista {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.inscripcion-item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  background: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: var(--space-md);
+  box-shadow: var(--shadow-soft);
+}
+
+.inscripcion-item__info {
+  flex: 1;
+}
+
+.inscripcion-item__curso {
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+.inscripcion-item__meta {
+  font-size: 0.82rem;
+  color: var(--color-ink-soft);
+  margin-top: 0.2rem;
+}
+
+.badge-estado {
+  display: inline-block;
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.badge-estado--activa {
+  background: #E9ECFB;
+  color: var(--color-accent-dark);
+}
+
+.badge-estado--completada {
+  background: #E7F3ED;
+  color: var(--color-success);
+}
+
+.badge-estado--cancelada {
+  background: #FBEAE8;
+  color: var(--color-danger);
+}
+
+.inscripcion-item__acciones {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.inscripcion-item__acciones select {
+  padding: 0.4rem 0.6rem;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  font-size: 0.82rem;
+}

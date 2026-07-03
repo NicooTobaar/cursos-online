@@ -1,0 +1,49 @@
+.auth-pagina {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-lg);
+  background: linear-gradient(180deg, var(--color-paper) 0%, var(--color-paper-alt) 100%);
+}
+
+.auth-tarjeta {
+  width: 100%;
+  max-width: 420px;
+  background: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: var(--space-xl) var(--space-lg);
+  box-shadow: var(--shadow-card);
+}
+
+.auth-tarjeta__eyebrow {
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--color-accent);
+  font-weight: 600;
+  margin-bottom: var(--space-xs);
+}
+
+.auth-tarjeta__titulo {
+  font-size: 1.8rem;
+  margin-bottom: var(--space-sm);
+}
+
+.auth-tarjeta__subtitulo {
+  color: var(--color-ink-soft);
+  font-size: 0.95rem;
+  margin-bottom: var(--space-lg);
+}
+
+.auth-tarjeta .boton--primario {
+  width: 100%;
+}
+
+.auth-tarjeta__pie {
+  margin-top: var(--space-lg);
+  text-align: center;
+  font-size: 0.9rem;
+  color: var(--color-ink-soft);
+}
